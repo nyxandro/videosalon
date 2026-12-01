@@ -1,0 +1,90 @@
+<template>
+  <style>
+    @font-face {
+      font-family: 'Cormorant Garamond';
+      font-style: italic;
+      font-weight: 600;
+      font-display: block;
+      src: url('assets/fonts/cormorant-garamond-600-italic-cyrillic.woff2') format('woff2');
+      unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+    }
+    @font-face {
+      font-family: 'Cormorant Garamond';
+      font-style: italic;
+      font-weight: 600;
+      font-display: block;
+      src: url('assets/fonts/cormorant-garamond-600-italic-latin.woff2') format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+    @font-face {
+      font-family: 'Manrope';
+      font-style: normal;
+      font-weight: 500;
+      font-display: block;
+      src: url('assets/fonts/manrope-500-normal-cyrillic.woff2') format('woff2');
+      unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+    }
+    @font-face {
+      font-family: 'Manrope';
+      font-style: normal;
+      font-weight: 500;
+      font-display: block;
+      src: url('assets/fonts/manrope-500-normal-latin.woff2') format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+    @font-face {
+      font-family: 'Manrope';
+      font-style: normal;
+      font-weight: 800;
+      font-display: block;
+      src: url('assets/fonts/manrope-800-normal-cyrillic.woff2') format('woff2');
+      unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+    }
+    @font-face {
+      font-family: 'Manrope';
+      font-style: normal;
+      font-weight: 800;
+      font-display: block;
+      src: url('assets/fonts/manrope-800-normal-latin.woff2') format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+    @font-face {
+      font-family: 'Unbounded';
+      font-style: normal;
+      font-weight: 900;
+      font-display: block;
+      src: url('assets/fonts/unbounded-900-normal-cyrillic.woff2') format('woff2');
+      unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+    }
+    @font-face {
+      font-family: 'Unbounded';
+      font-style: normal;
+      font-weight: 900;
+      font-display: block;
+      src: url('assets/fonts/unbounded-900-normal-latin.woff2') format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #0b0d10; }
+    .full { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    #s1-cam { position: absolute; inset: 0; transform-origin: 50% 40%; }
+    #s1-shade { position: absolute; left: 0; right: 0; bottom: 0; height: 1100px; background: linear-gradient(to bottom, rgba(8,10,14,0) 0%, rgba(8,10,14,0.82) 62%, rgba(8,10,14,0.92) 100%); }
+    #s1-title { position: absolute; left: 64px; right: 64px; top: 1060px; font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 600; font-size: 136px; line-height: 0.95; color: #fff; }
+    #s1-sub { position: absolute; left: 64px; top: 1410px; font-family: 'Manrope', sans-serif; font-weight: 500; font-size: 56px; color: #e8e2d6; }
+    #s1-sub b { font-weight: 800; color: #ff8a5b; }
+  </style>
+  <div id="root" data-composition-id="s1" data-width="1080" data-height="1920" lang="ru">
+    <div id="s1-cam"><video id="s1-v" class="clip full" data-start="0" data-duration="3.8" data-track-index="0" src="assets/media/office.mp4" muted playsinline></video></div>
+    <div id="s1-shade"></div>
+    <div id="s1-title">Понедельник,<br>8:47</div>
+    <div id="s1-sub">до отпуска — <b>211 дней</b></div>
+  </div>
+  <script>
+    (function () {
+      var tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s1-cam", { scale: 1 }, { scale: 1.07, duration: 3.8, ease: "none" }, 0);
+      tl.fromTo("#s1-title", { y: 0 }, { y: -12, duration: 3.8, ease: "none" }, 0);
+      tl.fromTo("#s1-sub", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power2.out" }, 1.0);
+      window.__timelines["s1"] = tl;
+    })();
+  </script>
+</template>

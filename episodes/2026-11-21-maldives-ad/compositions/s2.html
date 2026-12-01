@@ -1,0 +1,91 @@
+<template>
+  <style>
+    @font-face {
+      font-family: 'Cormorant Garamond';
+      font-style: italic;
+      font-weight: 600;
+      font-display: block;
+      src: url('assets/fonts/cormorant-garamond-600-italic-cyrillic.woff2') format('woff2');
+      unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+    }
+    @font-face {
+      font-family: 'Cormorant Garamond';
+      font-style: italic;
+      font-weight: 600;
+      font-display: block;
+      src: url('assets/fonts/cormorant-garamond-600-italic-latin.woff2') format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+    @font-face {
+      font-family: 'Manrope';
+      font-style: normal;
+      font-weight: 500;
+      font-display: block;
+      src: url('assets/fonts/manrope-500-normal-cyrillic.woff2') format('woff2');
+      unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+    }
+    @font-face {
+      font-family: 'Manrope';
+      font-style: normal;
+      font-weight: 500;
+      font-display: block;
+      src: url('assets/fonts/manrope-500-normal-latin.woff2') format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+    @font-face {
+      font-family: 'Manrope';
+      font-style: normal;
+      font-weight: 800;
+      font-display: block;
+      src: url('assets/fonts/manrope-800-normal-cyrillic.woff2') format('woff2');
+      unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+    }
+    @font-face {
+      font-family: 'Manrope';
+      font-style: normal;
+      font-weight: 800;
+      font-display: block;
+      src: url('assets/fonts/manrope-800-normal-latin.woff2') format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+    @font-face {
+      font-family: 'Unbounded';
+      font-style: normal;
+      font-weight: 900;
+      font-display: block;
+      src: url('assets/fonts/unbounded-900-normal-cyrillic.woff2') format('woff2');
+      unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+    }
+    @font-face {
+      font-family: 'Unbounded';
+      font-style: normal;
+      font-weight: 900;
+      font-display: block;
+      src: url('assets/fonts/unbounded-900-normal-latin.woff2') format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #0b0d10; }
+    .full { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .s2-half { position: absolute; inset: 0; }
+    .s2-paper { position: absolute; inset: 0; background: #f4efe6; }
+    #s2-left { transform-origin: 0% 100%; } #s2-right { transform-origin: 100% 100%; }
+    #s2-title { position: absolute; left: 64px; right: 64px; top: 1130px; font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 600; font-size: 132px; line-height: 0.95; color: #fff; text-shadow: 0 6px 40px rgba(0, 25, 35, 0.55); }
+  </style>
+  <div id="root" data-composition-id="s2" data-width="1080" data-height="1920" lang="ru">
+    <video id="s2-v" class="clip full" data-start="0" data-duration="3.2" data-track-index="0" src="assets/media/coast.mp4" muted playsinline></video>
+    <div id="s2-title">А мог бы<br>быть здесь</div>
+    <div class="s2-half" id="s2-left" data-layout-ignore><div class="s2-paper" style="clip-path: polygon(0px 0px, 554px 0px, 580px 96px, 536px 192px, 588px 288px, 544px 384px, 576px 480px, 524px 576px, 568px 672px, 530px 768px, 584px 864px, 542px 960px, 572px 1056px, 526px 1152px, 564px 1248px, 534px 1344px, 586px 1440px, 538px 1536px, 578px 1632px, 546px 1728px, 574px 1824px, 532px 1920px, 0px 1920px);"></div><img class="full" src="assets/media/office-freeze-left.png" alt="" style="clip-path: polygon(0px 0px, 540px 0px, 566px 96px, 522px 192px, 574px 288px, 530px 384px, 562px 480px, 510px 576px, 554px 672px, 516px 768px, 570px 864px, 528px 960px, 558px 1056px, 512px 1152px, 550px 1248px, 520px 1344px, 572px 1440px, 524px 1536px, 564px 1632px, 532px 1728px, 560px 1824px, 518px 1920px, 0px 1920px);"></div>
+    <div class="s2-half" id="s2-right" data-layout-ignore><div class="s2-paper" style="clip-path: polygon(1080px 0px, 526px 0px, 552px 96px, 508px 192px, 560px 288px, 516px 384px, 548px 480px, 496px 576px, 540px 672px, 502px 768px, 556px 864px, 514px 960px, 544px 1056px, 498px 1152px, 536px 1248px, 506px 1344px, 558px 1440px, 510px 1536px, 550px 1632px, 518px 1728px, 546px 1824px, 504px 1920px, 1080px 1920px);"></div><img class="full" src="assets/media/office-freeze-right.png" alt="" style="clip-path: polygon(1080px 0px, 540px 0px, 566px 96px, 522px 192px, 574px 288px, 530px 384px, 562px 480px, 510px 576px, 554px 672px, 516px 768px, 570px 864px, 528px 960px, 558px 1056px, 512px 1152px, 550px 1248px, 520px 1344px, 572px 1440px, 524px 1536px, 564px 1632px, 532px 1728px, 560px 1824px, 518px 1920px, 1080px 1920px);"></div>
+  </div>
+  <script>
+    (function () {
+      var tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s2-left", { x: 0, y: 0, rotation: 0 }, { x: -10, y: 4, rotation: -0.6, duration: 0.15, ease: "power2.out" }, 0);
+      tl.fromTo("#s2-right", { x: 0, y: 0, rotation: 0 }, { x: 10, y: 6, rotation: 0.6, duration: 0.15, ease: "power2.out" }, 0);
+      tl.fromTo("#s2-left", { x: -10, y: 4, rotation: -0.6 }, { x: -820, y: 140, rotation: -14, duration: 0.75, ease: "power3.in", immediateRender: false }, 0.2);
+      tl.fromTo("#s2-right", { x: 10, y: 6, rotation: 0.6 }, { x: 820, y: 180, rotation: 14, duration: 0.75, ease: "power3.in", immediateRender: false }, 0.26);
+      tl.fromTo("#s2-title", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "power3.out" }, 0.8);
+      window.__timelines["s2"] = tl;
+    })();
+  </script>
+</template>

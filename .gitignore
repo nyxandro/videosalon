@@ -1,0 +1,19 @@
+# Зависимости
+node_modules/
+
+# Рабочие файлы движка: снимки, кэш, история
+**/.hyperframes/
+
+# Готовые ролики и кадры направлений — не в git
+**/renders/
+**/directions/*/still/
+**/directions/*/draft/
+
+# Логи
+*.log
+
+# Секреты (ключи API)
+.env
+
+# Исходные видео эпизодов — тяжёлые; откуда их взять заново, записано в assets/media/SOURCES.md
+episodes/*/assets/media/*.mp4

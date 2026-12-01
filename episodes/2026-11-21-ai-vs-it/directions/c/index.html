@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ru" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face {
+        font-family: 'Unbounded';
+        font-style: normal;
+        font-weight: 900;
+        font-display: block;
+        src: url('assets/fonts/unbounded-900-normal-cyrillic.woff2') format('woff2');
+        unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+      }
+      @font-face {
+        font-family: 'Unbounded';
+        font-style: normal;
+        font-weight: 900;
+        font-display: block;
+        src: url('assets/fonts/unbounded-900-normal-latin.woff2') format('woff2');
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+      }
+      @font-face {
+        font-family: 'Manrope';
+        font-style: normal;
+        font-weight: 800;
+        font-display: block;
+        src: url('assets/fonts/manrope-800-normal-cyrillic.woff2') format('woff2');
+        unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+      }
+      @font-face {
+        font-family: 'Manrope';
+        font-style: normal;
+        font-weight: 800;
+        font-display: block;
+        src: url('assets/fonts/manrope-800-normal-latin.woff2') format('woff2');
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #ffe14d; }
+      #root { width: 100%; height: 100%; position: relative; color: #111; }
+      #bg { position: absolute; inset: 0; background: #ffe14d; }
+      .big { position: absolute; left: 64px; font-family: 'Unbounded', sans-serif; font-weight: 900; text-transform: uppercase; line-height: 1; white-space: nowrap; }
+      .hook { font-size: 132px; }
+      #h1 { top: 560px; } #h2 { top: 712px; } #h3 { top: 864px; color: #ffe14d; background: #111; padding: 10px 22px 6px; }
+      .word { font-size: 178px; }
+      #w1 { top: 590px; } #w2 { top: 790px; }
+      .word span { display: inline-block; }
+      #disk { position: absolute; left: 380px; top: 640px; width: 320px; height: 320px; border-radius: 50%; background: #111; display: flex; align-items: center; justify-content: center; }
+      #disk .logo { width: 200px; height: 200px; color: #d97757; }
+      .capwrap { position: absolute; left: 64px; right: 64px; overflow: hidden; font-family: 'Manrope', sans-serif; font-weight: 800; text-transform: uppercase; text-align: center; }
+      #c1 { top: 1030px; font-size: 76px; } #c2 { top: 1120px; font-size: 64px; }
+      .capwrap span { display: inline-block; }
+      #tag { position: absolute; left: 64px; top: 1440px; font-family: 'Manrope', sans-serif; font-weight: 800; font-size: 30px; letter-spacing: 0.14em; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="3" data-width="1080" data-height="1920">
+      <div id="bg"></div>
+      <div id="hook" class="clip" data-start="0" data-duration="1.35" data-track-index="1">
+        <div class="big hook" id="h1">Навыки</div>
+        <div class="big hook" id="h2">сеньора</div>
+        <div class="big hook" id="h3">2026</div>
+      </div>
+      <div id="skill" class="clip" data-start="1.1" data-duration="1.9" data-track-index="2">
+        <div class="big word" id="w1"><span>П</span><span>И</span><span>Ш</span><span>Е</span><span>Т</span></div>
+        <div class="big word" id="w2"><span>К</span><span>О</span><span>Д</span></div>
+        <div id="disk" data-layout-allow-occlusion><svg xmlns="http://www.w3.org/2000/svg" class="logo" viewBox="0 0 24 24"><path fill="currentColor" d="m4.714 15.956l4.718-2.648l.079-.23l-.08-.128h-.23l-.79-.048l-2.695-.073l-2.337-.097l-2.265-.122l-.57-.121l-.535-.704l.055-.353l.48-.321l.685.06l1.518.104l2.277.157l1.651.098l2.447.255h.389l.054-.158l-.133-.097l-.103-.098l-2.356-1.596l-2.55-1.688l-1.336-.972l-.722-.491L2 6.223l-.158-1.008l.656-.722l.88.06l.224.061l.893.686l1.906 1.476l2.49 1.833l.364.304l.146-.104l.018-.072l-.164-.274l-1.354-2.446l-1.445-2.49l-.644-1.032l-.17-.619a3 3 0 0 1-.103-.729L6.287.133L6.7 0l.995.134l.42.364l.619 1.415L9.735 4.14l1.555 3.03l.455.898l.243.832l.09.255h.159V9.01l.127-1.706l.237-2.095l.23-2.695l.08-.76l.376-.91l.747-.492l.583.28l.48.685l-.067.444l-.286 1.851l-.558 2.903l-.365 1.942h.213l.243-.242l.983-1.306l1.652-2.064l.728-.82l.85-.904l.547-.431h1.032l.759 1.129l-.34 1.166l-1.063 1.347l-.88 1.142l-1.263 1.7l-.79 1.36l.074.11l.188-.02l2.853-.606l1.542-.28l1.84-.315l.832.388l.09.395l-.327.807l-1.967.486l-2.307.462l-3.436.813l-.043.03l.049.061l1.548.146l.662.036h1.62l3.018.225l.79.522l.473.638l-.08.485l-1.213.62l-1.64-.389l-3.825-.91l-1.31-.329h-.183v.11l1.093 1.068l2.003 1.81l2.508 2.33l.127.578l-.321.455l-.34-.049l-2.204-1.657l-.85-.747l-1.925-1.62h-.127v.17l.443.649l2.343 3.521l.122 1.08l-.17.353l-.607.213l-.668-.122l-1.372-1.924l-1.415-2.168l-1.141-1.943l-.14.08l-.674 7.254l-.316.37l-.728.28l-.607-.461l-.322-.747l.322-1.476l.388-1.924l.316-1.53l.285-1.9l.17-.632l-.012-.042l-.14.018l-1.432 1.967l-2.18 2.945l-1.724 1.845l-.413.164l-.716-.37l.066-.662l.401-.589l2.386-3.036l1.439-1.882l.929-1.086l-.006-.158h-.055L4.138 18.56l-1.13.146l-.485-.456l.06-.746l.231-.243l1.907-1.312Z"/></svg></div>
+        <div class="capwrap" id="c1"><span>Claude</span></div>
+        <div class="capwrap" id="c2"><span>справится быстрее</span></div>
+      </div>
+      <div id="footer" class="clip" data-start="0" data-duration="3" data-track-index="0">
+        <div id="tag">НАВЫК 1 / 5</div>
+      </div>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#h1, #h2, #h3", { x: 0 }, { x: 14, duration: 1, ease: "sine.inOut", stagger: 0.05 }, 0);
+      tl.fromTo("#h1, #h2, #h3", { y: 0 }, { y: -1300, duration: 0.32, ease: "power3.in", stagger: 0.04 }, 0.95);
+      tl.fromTo("#w1", { y: 900 }, { y: 0, duration: 0.42, ease: "expo.out" }, 1.15);
+      tl.fromTo("#w2", { y: 900 }, { y: 0, duration: 0.42, ease: "expo.out" }, 1.21);
+      tl.fromTo("#disk", { x: 900, rotation: 120, scale: 1 }, { x: 0, rotation: 0, scale: 1, duration: 0.22, ease: "power4.in" }, 1.6);
+      tl.fromTo("#disk", { scaleX: 1, scaleY: 1 }, { scaleX: 0.86, scaleY: 1.12, duration: 0.05, ease: "none" }, 1.82);
+      tl.fromTo("#disk", { scaleX: 0.86, scaleY: 1.12 }, { scaleX: 1, scaleY: 1, duration: 0.4, ease: "elastic.out(1, 0.45)" }, 1.87);
+      const rot = [-38, 24, -12, 45, -27, 31, -50, 18];
+      const dx = [-120, -60, 40, -20, 90, -140, 30, 110];
+      document.querySelectorAll("#w1 span, #w2 span").forEach(function (el, i) {
+        tl.fromTo(el, { x: 0, y: 0, rotation: 0 }, { x: dx[i], y: 1500, rotation: rot[i] * 4, duration: 0.7, ease: "power2.in" }, 1.82 + i * 0.018);
+      });
+      tl.fromTo("#c1 span", { y: 110 }, { y: 0, duration: 0.4, ease: "expo.out" }, 2.12);
+      tl.fromTo("#c2 span", { y: 100 }, { y: 0, duration: 0.4, ease: "expo.out" }, 2.2);
+      tl.fromTo("#tag", { opacity: 0.55 }, { opacity: 1, duration: 0.2 }, 1.82);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

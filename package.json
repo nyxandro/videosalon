@@ -1,0 +1,8 @@
+{
+  "name": "videosalon",
+  "private": true,
+  "description": "Студия сторис: агент делает вертикальные моушен-сторис на движке HyperFrames",
+  "devDependencies": {
+    "hyperframes": "0.9.77"
+  }
+}
